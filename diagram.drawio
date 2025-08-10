@@ -1,0 +1,360 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" scale="1" border="0" version="24.7.17">
+  <diagram name="Page-1" id="vKHB_7aCTMaqiKrFyZxC">
+    <mxGraphModel dx="3069" dy="2306" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-8" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-116" y="-104" width="2170" height="1122" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-32" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.651;exitY=0.997;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;exitPerimeter=0;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-15" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="559" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-15" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-81" y="292" width="496" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-16" value="&lt;b&gt;PublisherRequestHandler Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="42.5" y="309" width="249" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-17" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="-70" y="300" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-19" value="&lt;b&gt;Listening For Publisher Connection&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="33" y="383" width="293" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-20" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-138" y="364" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-33" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60.5" y="719" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-38" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="273.28427124746213" y="627.2842712474621" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-43" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-39" target="CKPHr4v-9kzQkYb4MIvF-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-79" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-39" target="CKPHr4v-9kzQkYb4MIvF-46" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-129" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-39" target="CKPHr4v-9kzQkYb4MIvF-117" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-39" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="677" y="-77" width="496" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-40" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="677" y="-74" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-41" value="&lt;b&gt;Server-Main Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="856" y="-70" width="151" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-42" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;PublisherDictionary&amp;lt;PubId,PubDataStruct&amp;gt;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;This Dictionary will be used accross all of the threads inside the Server&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;font-size: 16px; background-color: initial;&quot;&gt;List Publisher(&lt;/b&gt;&lt;span style=&quot;font-size: 16px; background-color: initial;&quot;&gt;just saving a list of ID&#39;s)&lt;/span&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;List Subscribers(&lt;/b&gt;Just saving the list of ID&#39;s)&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#12FF61;strokeWidth=9;" parent="1" vertex="1">
+          <mxGeometry x="749.5" y="-18" width="387" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-76" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-46" target="CKPHr4v-9kzQkYb4MIvF-66" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-46" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1329" y="292" width="676" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-47" value="&lt;b&gt;SubscriberRequestHandler&lt;/b&gt;&lt;div&gt;&lt;b&gt;Thread&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1553" y="314" width="267.5" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-48" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="1351" y="300" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-49" value="&lt;b&gt;Listening For Subscriber Connection&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1564" y="389" width="293.75" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-50" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;rotation=-180;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="358" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-51" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-91" y="719" width="303" height="203" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-52" value="&lt;b&gt;Publisher 1 Handler Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="-30" y="729" width="221" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-53" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="-76.5" y="739" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-54" value="&lt;b&gt;Communicating with publisher 1, when we got message then inserting the message to the queues for the SubscriberProcesses&amp;nbsp;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="-82" y="801" width="285" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-73" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-55" target="CKPHr4v-9kzQkYb4MIvF-52" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-74" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-55" target="CKPHr4v-9kzQkYb4MIvF-56" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-55" value="&lt;b&gt;ThreadPool For Publishers&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="205" y="559" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-56" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="279" y="719" width="303" height="203" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-57" value="&lt;b&gt;Publisher N Handler Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="338" y="729" width="228" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-58" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="291.5" y="739" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-59" value="&lt;b&gt;Communicating with publisher N,&lt;/b&gt;&lt;div&gt;&lt;b&gt;when we got message then inserting the message to the queues for the SubscriberProcesses&amp;nbsp;&lt;/b&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="279" y="796" width="291" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-60" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="-34.75" y="915.25" width="142.5" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-61" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="347" y="916" width="163" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-62" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1081" y="714.5" width="396" height="261" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-63" value="&lt;b&gt;Subscriber 1 Handler Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1145" y="734" width="241" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-64" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="1057" y="739" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-65" value="&lt;b&gt;Communicating with Subscriber 1&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1136.5" y="797" width="285" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-77" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-66" target="CKPHr4v-9kzQkYb4MIvF-62" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-78" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-66" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1702.5" y="724" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-66" value="&lt;b&gt;ThreadPool For Subsribers&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="1477" y="564" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-82" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="1173" y="941" width="107" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-83" value="Sending Message from our Queue, also reciving commands from the subscriber" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1128" y="871" width="302" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-84" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1557" y="724" width="396" height="261" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-85" value="&lt;b&gt;Subscriber M Handler Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1659" y="734" width="245" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-86" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="1571" y="739" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-87" value="&lt;b&gt;Communicating with Subscriber M&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1617" y="788" width="285" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-90" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="1687" y="941" width="107" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-92" value="Accepting connection on the SubscriberListener Socket" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1484" y="521" width="278" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-93" value="Accepting connection on the PublisherListener Socket" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="-15" y="525" width="278" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-94" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;Publisher Process N+1&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-750" y="324" width="266" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-95" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-94" target="CKPHr4v-9kzQkYb4MIvF-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-96" value="&lt;b&gt;ConnectToTheServer&lt;/b&gt;()" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="-440" y="368" width="184" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-97" value="&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;Publisher Process 1&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&amp;nbsp;sending our messages&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-96.5" y="1246" width="266" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-98" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-97" target="CKPHr4v-9kzQkYb4MIvF-60" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-100" value="&lt;b&gt;SendMessage()&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="-103" y="1146" width="132" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-101" value="&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;Publisher Process N&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&amp;nbsp;sending our messages&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="297.5" y="1246" width="266" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-102" value="&lt;b&gt;SendMessage()&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="284" y="1148" width="133.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-103" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-101" target="CKPHr4v-9kzQkYb4MIvF-61" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-104" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="-96.5" y="1246" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-105" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="297.5" y="1248" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-106" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;Subscriber Process M+1&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2329" y="320" width="266" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-107" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="CKPHr4v-9kzQkYb4MIvF-106" target="CKPHr4v-9kzQkYb4MIvF-50" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-108" value="&lt;b&gt;ConnectToTheServer&lt;/b&gt;()" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="2115" y="356" width="191" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-109" value="&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;Subscriber Process 1&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;Sending/Reciving data&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1099" y="1265" width="266" height="227" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-110" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="1105" y="1268" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-113" value="&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;Subscriber Process M&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px; background-color: initial;&quot;&gt;Sending/Reciving data&lt;/span&gt;&lt;font size=&quot;1&quot;&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1613" y="1268" width="266" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-114" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="1626" y="1266" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-117" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="664" y="663" width="288" height="339" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-118" value="&lt;b&gt;SubscriptionManager Thread&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="683.5" y="676" width="249" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-119" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="671" y="712" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-127" value="&lt;b&gt;Socket&lt;/b&gt;" style="shape=or;whiteSpace=wrap;html=1;rotation=-90;" parent="1" vertex="1">
+          <mxGeometry x="756" y="957" width="113" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-128" value="Sending Updated state of publishers, reciving the command from the subscriptionManager" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="704" y="820.5" width="223.5" height="92.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-130" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;We recive the the current subscirption at the begining of the connection then we reciving updates on the subscription and then we can send out command to Subscribe a process to a publisher or to cancle it&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;We will check the best way for that later&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="601.5" y="1486" width="413" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-133" value="&lt;b&gt;SubscritpionManager Process&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="690" y="1497" width="262" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-134" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/management/push_notifications.svg;" parent="1" vertex="1">
+          <mxGeometry x="607" y="1492" width="64" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-141" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-635" y="531" as="sourcePoint" />
+            <mxPoint x="-287" y="1338" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-681" y="1315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-142" value="If the connection was successfull, then we have to have the initialization messages, and if it was okey then the process become a publisher" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="-627" y="788" width="293" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-144" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2506" y="540" as="sourcePoint" />
+            <mxPoint x="1978" y="1360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2581" y="1378" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CKPHr4v-9kzQkYb4MIvF-145" value="If the connection was successfull, then the Process must make 1 subscription to be valid, and if that was successfull then the process will be a Subscriber" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="2180" y="796" width="313" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#12FF61;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="183" y="-756" width="846" height="526" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-2" value="&lt;b&gt;PublisherDictionary&amp;lt;PubId,PubDataStruct&amp;gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;This is the dictionary where we put the PubDataStruct when a Publisher got accepted, also from this Dictionary we can check when a Subscriber sends a request to subscribe that if the Publisher Exists, and if does then check if we can make the subscription (Current!=Max) and if is a place to make the subscription then we add the SubDataStruct to the PubDataStruct&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="176" y="-793" width="853" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-3" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;N&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="183" y="-582" width="219" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-4" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;N+1&lt;/b&gt;&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="183" y="-471" width="219" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-5" value="&lt;b style=&quot;font-size: 16px;&quot;&gt;N+2&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="183" y="-361" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-6" value="&lt;b&gt;PubDataStruct: -max number of Sub&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; -Current number of Sub&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; -Mutex to guarantee the&amp;nbsp;&lt;/b&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;consistency of the Max/Current Number and of the Array&lt;/b&gt;&lt;/span&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;background-color: initial;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;-List of pointers to the subDataStruct&lt;/b&gt;&lt;b style=&quot;background-color: initial;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="451" y="-582" width="558" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-7" value="&lt;div&gt;&lt;b&gt;Free to use ID for a publisher, also if a publisher send his own id, and that ID is already in use then canceling the connection and putting back the thread to the pool&lt;/b&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="451" y="-471" width="558" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-8" value="&lt;b&gt;PubDataStruct: -max number of Sub&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;-Current number of Sub&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; -Mutex to guarantee the&amp;nbsp;&lt;/b&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;consistency of the Max/Current Number and of the Array&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;background-color: initial;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;-List of pointers to the subDataStruct&lt;/b&gt;&lt;b style=&quot;background-color: initial;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="451" y="-360" width="559" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="ExlVSmYuiSq6R8ZjWHRc-9" value="&lt;b&gt;SubDataStruct: - Queue : where the PubThreads puts the messages&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;background-color: initial; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;b style=&quot;background-color: initial;&quot;&gt;-Semaphore&amp;nbsp; PublisherThread will&amp;nbsp; &quot;wake up&quot; the the SubscriberThread, and after &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;that the &amp;nbsp;we can send the Messages to the subscriber Process and if we run out &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; of messages then &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;blocking ourself on the semaphore&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;-&lt;b&gt;Counter of subscription made, and if 0 (after the Subcriber Process cancels or&amp;nbsp; &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;the SubPubManager cancels a subscription) then closing theconnection,realising &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; the thread&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;-Mutex for consistency of the Counter&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="1401" y="-505" width="610" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-1" value="&lt;b&gt;ManageSubPub()&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="620" y="1248" width="138" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-2" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=-0.009;entryY=0.095;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="CKPHr4v-9kzQkYb4MIvF-127" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="771" y="1486" as="sourcePoint" />
+            <mxPoint x="821" y="1436" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-3" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.6;entryY=0.002;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="CKPHr4v-9kzQkYb4MIvF-130" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="849.5" y="1065" as="sourcePoint" />
+            <mxPoint x="844.5" y="1362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-4" value="&lt;b&gt;UpdateTheManager()&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="856" y="1246" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-5" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=-0.007;entryY=0.108;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="CKPHr4v-9kzQkYb4MIvF-82" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1184" y="1265" as="sourcePoint" />
+            <mxPoint x="1234" y="1215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-6" value="&lt;b&gt;ChangeSubscription()&lt;/b&gt;&lt;div style=&quot;font-size: 10px;&quot;&gt;&lt;b&gt;Request for new Subscription, or canceling an existing&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="983" y="1110" width="186" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-8" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.644;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="CKPHr4v-9kzQkYb4MIvF-109" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1269" y="1051" as="sourcePoint" />
+            <mxPoint x="1269" y="1259" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-9" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.963;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;" parent="1" source="9Ft3F5Tfsu1jC6NrIfyG-6" target="9Ft3F5Tfsu1jC6NrIfyG-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-10" value="&lt;b&gt;ReciveMessage()&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1273" y="1133" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-11" value="&lt;b&gt;ChangeSubscription()&lt;/b&gt;&lt;div style=&quot;font-size: 10px;&quot;&gt;&lt;b&gt;Request for new Subscription, or canceling an existing&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1494" y="1102" width="188" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-12" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.005;entryY=0.118;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="CKPHr4v-9kzQkYb4MIvF-90" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1696" y="1268" as="sourcePoint" />
+            <mxPoint x="1746" y="1218" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-13" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.651;entryY=0.005;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="CKPHr4v-9kzQkYb4MIvF-113" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1783" y="1050" as="sourcePoint" />
+            <mxPoint x="1785" y="1159" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Ft3F5Tfsu1jC6NrIfyG-14" value="&lt;b&gt;ReciveMessage()&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1791" y="1127" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mYsSs2dqwPBbzhr-0Ked-1" value="Sending Message from our Queue, also reciving commands from the subscriber" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1604" y="868" width="302" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
